@@ -1,11 +1,19 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-11-30T06:38:58.552Z",
+  "generatedAt": "2026-11-30T06:43:35.835Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/a2ui-catalog",
     "ref": "main",
     "events": [
+      {
+        "sha": "d13c4228733544376b6e8b6d7edaa49da72cefa6",
+        "subject": "chore(deps): update dependency com.ncorti.ktfmt.gradle to v0.29.0 (#92)",
+        "at": "2026-11-30T06:34:39Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "f33fb324eda8c581a8433842a3c12a726fe70654",
         "subject": "chore(deps): update compose-ai-tools to v2.105.0 (#91)",
