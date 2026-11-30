@@ -1,6 +1,6 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-11-27T17:08:54.938Z",
+  "generatedAt": "2026-11-30T06:09:15.499Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/a2ui-catalog",
@@ -394,46 +394,6 @@
         "sha": "7ac80d608bb21fd9a715883471270fae24a8523e",
         "subject": "fix(deps): update dependency ee.schimke.composeai:compose-preview-daemon-bom to v3.27.0 (#45)",
         "at": "2026-11-01T08:17:24Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "8553c22074fd081ca418744c54dee7915010bf43",
-        "subject": "fix(deps): update a2ui to v1.0.0-alpha02 (#37)",
-        "at": "2026-10-29T14:21:20Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "ceacbbc29a75cbdbd5d9335cd66612ac9855bd18",
-        "subject": "chore(deps): update compose-ai-tools to v2.74.1 (#40)",
-        "at": "2026-10-29T12:13:39Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "c95d63724b484a1073414cf88339de847c43cb04",
-        "subject": "fix(deps): update compose-multiplatform to v1.13.0-beta01 (#39)",
-        "at": "2026-10-29T12:13:00Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "05497a6adc69d44652c22930ad43a0f16a6a460b",
-        "subject": "fix(deps): update dependency ee.schimke.composeai:compose-preview-daemon-bom to v3.26.0 (#41)",
-        "at": "2026-10-29T12:12:38Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "b0fb0b258f10b327cc0d6f84c4bd79f8d6170d00",
-        "subject": "chore(deps): update github-actions (#38)",
-        "at": "2026-10-29T12:09:15Z",
         "author": "renovate[bot]",
         "previewIds": [],
         "components": []
