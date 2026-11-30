@@ -1926,8 +1926,8 @@
     "androidx.a2ui.compose:compose-runtime",
     "androidx.a2ui:a2ui-model"
   ],
-  "renderer": "compose-preview 2.104.0",
-  "generatedAt": "2026-11-30T06:14:39.866Z",
+  "renderer": "compose-preview 2.105.0",
+  "generatedAt": "2026-11-30T06:43:24.940Z",
   "display": {
     "hero": "Card"
   },
@@ -1947,7 +1947,7 @@
   "uiBuilderFile": "ui-builder.json",
   "uiBuilderRuntime": {
     "path": "ui-builder/runtime.zip",
-    "runtimeId": "a2ui-p2-a7e875ff3630",
+    "runtimeId": "a2ui-p2-f33fb324eda8",
     "protocolVersion": 2,
     "integritySha256": "bdc9b6c983645fb3a92696031905d01e295b3a757914e8f9d86ac8be04642c08"
   },
