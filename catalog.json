@@ -7412,8 +7412,8 @@
   "library": [
     "androidx.compose.material3:material3-a2ui"
   ],
-  "renderer": "compose-preview 2.104.0",
-  "generatedAt": "2026-11-30T06:08:59.669Z",
+  "renderer": "compose-preview 2.105.0",
+  "generatedAt": "2026-11-30T06:38:45.055Z",
   "display": {
     "role": "samples",
     "hero": "Button"

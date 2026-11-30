@@ -1,11 +1,19 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-11-30T06:09:15.499Z",
+  "generatedAt": "2026-11-30T06:38:58.552Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/a2ui-catalog",
     "ref": "main",
     "events": [
+      {
+        "sha": "f33fb324eda8c581a8433842a3c12a726fe70654",
+        "subject": "chore(deps): update compose-ai-tools to v2.105.0 (#91)",
+        "at": "2026-11-30T06:34:27Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "a7e875ff36308849c6608ae10228e275436dbc11",
         "subject": "chore(deps): update gradle to v9.9.3 (#90)",
