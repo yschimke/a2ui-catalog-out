@@ -1,11 +1,35 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-02T09:54:01.538Z",
+  "generatedAt": "2026-12-02T09:58:44.469Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/a2ui-catalog",
     "ref": "main",
     "events": [
+      {
+        "sha": "4f12503c90e1bd361ab7f27355e3f42a3d18ed73",
+        "subject": "chore(deps): update compose-ai-tools (#96)",
+        "at": "2026-12-02T09:49:57Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "e226a7844f89f5fb31b0a4722766da1810b6a891",
+        "subject": "fix(deps): update compose-multiplatform to v1.13.0 (#95)",
+        "at": "2026-12-02T09:48:58Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "2d11fe60f43cf83e3128ec8d4909aa7bded92e7d",
+        "subject": "chore(deps): update github-actions (#97)",
+        "at": "2026-12-02T09:48:44Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "fa71e3fbf84c7b510db31643510bd206da0fe801",
         "subject": "fix(deps): update dependency ee.schimke.composeai:compose-preview-daemon-bom to v3.30.0 (#98)",
