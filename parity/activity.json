@@ -1,11 +1,19 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-02T09:58:44.469Z",
+  "generatedAt": "2026-12-02T10:07:31.073Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/a2ui-catalog",
     "ref": "main",
     "events": [
+      {
+        "sha": "aab1a46d3f103f91c6783cee73df6a215a107fc4",
+        "subject": "chore(deps): update A2UI CMP port to Compose Multiplatform 1.13.0 (cmp03) (#94)",
+        "at": "2026-12-02T10:01:57Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "4f12503c90e1bd361ab7f27355e3f42a3d18ed73",
         "subject": "chore(deps): update compose-ai-tools (#96)",
