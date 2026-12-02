@@ -1,0 +1,316 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../material3-a2ui/1.0.0-alpha01-cmp03/material3-a2ui-1.0.0-alpha01-cmp03.module",
+    "group": "ee.schimke.a2uicmp",
+    "module": "material3-a2ui",
+    "version": "1.0.0-alpha01-cmp03",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "wasmJsApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "dependencies": [
+        {
+          "group": "ee.schimke.a2uicmp",
+          "module": "a2ui-model",
+          "version": {
+            "requires": "1.0.0-alpha01-cmp03"
+          }
+        },
+        {
+          "group": "ee.schimke.a2uicmp",
+          "module": "a2ui-compose-runtime",
+          "version": {
+            "requires": "1.0.0-alpha01-cmp03"
+          }
+        },
+        {
+          "group": "ee.schimke.a2uicmp",
+          "module": "a2ui-compose-ui",
+          "version": {
+            "requires": "1.0.0-alpha01-cmp03"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.animation",
+          "module": "animation",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "material3-a2ui-wasm-js-1.0.0-alpha01-cmp03.klib",
+          "url": "material3-a2ui-wasm-js-1.0.0-alpha01-cmp03.klib",
+          "size": 337126,
+          "sha512": "83e4c0cd8854232d690539847819ea208c99d15da59e97048bf8966929ba0c9e763e3becc3ee8094eb9101eb72bab35cfd6681b2ea3348c90d664befbe28bd02",
+          "sha256": "8474da7fefb9b97d538fe88118e7060d844e9f245b82fc2d9010327c127448c4",
+          "sha1": "4834058eb30ae938f3742f1fcce4204d790a553d",
+          "md5": "4128740f2bb3012e8bc725683fe78616"
+        }
+      ]
+    },
+    {
+      "name": "wasmJsRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "dependencies": [
+        {
+          "group": "ee.schimke.a2uicmp",
+          "module": "a2ui-model",
+          "version": {
+            "requires": "1.0.0-alpha01-cmp03"
+          }
+        },
+        {
+          "group": "ee.schimke.a2uicmp",
+          "module": "a2ui-compose-runtime",
+          "version": {
+            "requires": "1.0.0-alpha01-cmp03"
+          }
+        },
+        {
+          "group": "ee.schimke.a2uicmp",
+          "module": "a2ui-compose-ui",
+          "version": {
+            "requires": "1.0.0-alpha01-cmp03"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.animation",
+          "module": "animation",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "ee.schimke.a2uicmp",
+          "module": "a2ui-port-runtime",
+          "version": {
+            "requires": "1.0.0-alpha01-cmp03"
+          }
+        },
+        {
+          "group": "ee.schimke.a2uicmp",
+          "module": "a2ui-engine",
+          "version": {
+            "requires": "1.0.0-alpha01-cmp03"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.foundation",
+          "module": "foundation",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.material3",
+          "module": "material3",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.ui",
+          "module": "ui",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "androidx.collection",
+          "module": "collection",
+          "version": {
+            "requires": "1.7.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "material3-a2ui-wasm-js-1.0.0-alpha01-cmp03.klib",
+          "url": "material3-a2ui-wasm-js-1.0.0-alpha01-cmp03.klib",
+          "size": 337126,
+          "sha512": "83e4c0cd8854232d690539847819ea208c99d15da59e97048bf8966929ba0c9e763e3becc3ee8094eb9101eb72bab35cfd6681b2ea3348c90d664befbe28bd02",
+          "sha256": "8474da7fefb9b97d538fe88118e7060d844e9f245b82fc2d9010327c127448c4",
+          "sha1": "4834058eb30ae938f3742f1fcce4204d790a553d",
+          "md5": "4128740f2bb3012e8bc725683fe78616"
+        }
+      ]
+    },
+    {
+      "name": "wasmJsSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "files": [
+        {
+          "name": "material3-a2ui-wasm-js-1.0.0-alpha01-cmp03-sources.jar",
+          "url": "material3-a2ui-wasm-js-1.0.0-alpha01-cmp03-sources.jar",
+          "size": 123603,
+          "sha512": "039edc2e0cedb87dabbebaba1632c04596f2a2b631e0019746d9fcf03a775909067378a21d0258e1c8e189eb4f792b66f894b190b9f931dff9d82c3b653895b8",
+          "sha256": "13e8dcdbc64fb49b3f8263b4d780d54ab053d7218cb8aae8a2aba27e58de494f",
+          "sha1": "d0447cf2bde8b9524b939ad1a97f87ad983099f6",
+          "md5": "3e5ecafca2a3808f49ad0f2db8173ab7"
+        }
+      ]
+    },
+    {
+      "name": "wasmJsResourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.libraryelements": "kotlin-multiplatformresourcesjs",
+        "org.gradle.usage": "kotlin-multiplatformresourcesjs",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "dependencies": [
+        {
+          "group": "ee.schimke.a2uicmp",
+          "module": "a2ui-model",
+          "version": {
+            "requires": "1.0.0-alpha01-cmp03"
+          }
+        },
+        {
+          "group": "ee.schimke.a2uicmp",
+          "module": "a2ui-compose-runtime",
+          "version": {
+            "requires": "1.0.0-alpha01-cmp03"
+          }
+        },
+        {
+          "group": "ee.schimke.a2uicmp",
+          "module": "a2ui-compose-ui",
+          "version": {
+            "requires": "1.0.0-alpha01-cmp03"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.animation",
+          "module": "animation",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "ee.schimke.a2uicmp",
+          "module": "a2ui-port-runtime",
+          "version": {
+            "requires": "1.0.0-alpha01-cmp03"
+          }
+        },
+        {
+          "group": "ee.schimke.a2uicmp",
+          "module": "a2ui-engine",
+          "version": {
+            "requires": "1.0.0-alpha01-cmp03"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.foundation",
+          "module": "foundation",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.material3",
+          "module": "material3",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.ui",
+          "module": "ui",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "androidx.collection",
+          "module": "collection",
+          "version": {
+            "requires": "1.7.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "material3-a2ui-1.0.0-alpha01-cmp03.kotlin_resources.zip",
+          "url": "material3-a2ui-wasm-js-1.0.0-alpha01-cmp03-kotlin_resources.kotlin_resources.zip",
+          "size": 354,
+          "sha512": "2f211ff4e9d3f9b2ddf9ddb9093a602968a0511c50990644498b056cedf1a942f23f7f2ab7f6fe6bc2d79f204cb103cb62716214a33d6324f9e9feb1f7bc831a",
+          "sha256": "bef8a624b59173f6c23ce923ca08c1a7925a69e2d42e39d5cfe55fabdd5feeac",
+          "sha1": "c10cb86a6e19581c69ad5e88717e1c897c02f45d",
+          "md5": "dabeb2c8076508d7871a153d3b0fac3f"
+        }
+      ]
+    }
+  ]
+}

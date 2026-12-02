@@ -1,0 +1,165 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../a2ui-compose-runtime/1.0.0-alpha01-cmp03/a2ui-compose-runtime-1.0.0-alpha01-cmp03.module",
+    "group": "ee.schimke.a2uicmp",
+    "module": "a2ui-compose-runtime",
+    "version": "1.0.0-alpha01-cmp03",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "ee.schimke.a2uicmp",
+          "module": "a2ui-model",
+          "version": {
+            "requires": "1.0.0-alpha01-cmp03"
+          }
+        },
+        {
+          "group": "ee.schimke.a2uicmp",
+          "module": "a2ui-engine",
+          "version": {
+            "requires": "1.0.0-alpha01-cmp03"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "a2ui-compose-runtime-jvm-1.0.0-alpha01-cmp03.jar",
+          "url": "a2ui-compose-runtime-jvm-1.0.0-alpha01-cmp03.jar",
+          "size": 121341,
+          "sha512": "1811166d9618138ebaa2ce0ead0d9f24d0ebcdde3efe4e906ac8d23a526c62726b7c8436ec1a286459422cccf967f56bae8f4a69920588820ce366c1d44d300b",
+          "sha256": "81afa653e71373adc59eb32dab170e90510c98ae02c6627ed3e50c6e40512c34",
+          "sha1": "755168b3d1f7cf8087cba6f2a96cce1d339cd159",
+          "md5": "fc5c1d180bcdb0496dfdfbb975a8e077"
+        }
+      ]
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "ee.schimke.a2uicmp",
+          "module": "a2ui-model",
+          "version": {
+            "requires": "1.0.0-alpha01-cmp03"
+          }
+        },
+        {
+          "group": "ee.schimke.a2uicmp",
+          "module": "a2ui-engine",
+          "version": {
+            "requires": "1.0.0-alpha01-cmp03"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "ee.schimke.a2uicmp",
+          "module": "a2ui-port-runtime",
+          "version": {
+            "requires": "1.0.0-alpha01-cmp03"
+          }
+        },
+        {
+          "group": "androidx.annotation",
+          "module": "annotation",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "androidx.collection",
+          "module": "collection",
+          "version": {
+            "requires": "1.7.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "a2ui-compose-runtime-jvm-1.0.0-alpha01-cmp03.jar",
+          "url": "a2ui-compose-runtime-jvm-1.0.0-alpha01-cmp03.jar",
+          "size": 121341,
+          "sha512": "1811166d9618138ebaa2ce0ead0d9f24d0ebcdde3efe4e906ac8d23a526c62726b7c8436ec1a286459422cccf967f56bae8f4a69920588820ce366c1d44d300b",
+          "sha256": "81afa653e71373adc59eb32dab170e90510c98ae02c6627ed3e50c6e40512c34",
+          "sha1": "755168b3d1f7cf8087cba6f2a96cce1d339cd159",
+          "md5": "fc5c1d180bcdb0496dfdfbb975a8e077"
+        }
+      ]
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "a2ui-compose-runtime-jvm-1.0.0-alpha01-cmp03-sources.jar",
+          "url": "a2ui-compose-runtime-jvm-1.0.0-alpha01-cmp03-sources.jar",
+          "size": 33308,
+          "sha512": "a9d8252ca75fdf66a3d154be262c7badbd57ab7f8113d30a7e3587167e31d320ea7ce1fc02cd2a9661098e1322459ba6c5b0863ce47cbbfc5bccf1b5e518d804",
+          "sha256": "2c0ecae2f3cd283071cbc658ee7b6f8eb52932b8246381f902345d699aab5d94",
+          "sha1": "4d7e3a93067e6921a0e43c9c132474aacdc6ebbd",
+          "md5": "7c8a35b4cbe77d52eb5bd0ab73035944"
+        }
+      ]
+    }
+  ]
+}
