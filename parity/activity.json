@@ -1,11 +1,27 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-11-30T06:43:35.835Z",
+  "generatedAt": "2026-12-02T09:54:01.538Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/a2ui-catalog",
     "ref": "main",
     "events": [
+      {
+        "sha": "fa71e3fbf84c7b510db31643510bd206da0fe801",
+        "subject": "fix(deps): update dependency ee.schimke.composeai:compose-preview-daemon-bom to v3.30.0 (#98)",
+        "at": "2026-12-02T09:48:26Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "bcfd5a96fa088c67a74420e4bf32e17d7ae45d18",
+        "subject": "chore(deps): update yschimke/compose-ai-tools action to v2.106.0 (#93)",
+        "at": "2026-11-30T09:40:07Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "d13c4228733544376b6e8b6d7edaa49da72cefa6",
         "subject": "chore(deps): update dependency com.ncorti.ktfmt.gradle to v0.29.0 (#92)",
@@ -378,38 +394,6 @@
         "sha": "0f9478fc07187298c7ce003d96f9116021717cc9",
         "subject": "chore(deps): update compose-ai-tools to v2.88.0 (#49)",
         "at": "2026-11-07T16:25:35Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "7bb83f65bd0c5b6ba552f1e49a8217f0e63d3e1e",
-        "subject": "chore(deps): update compose-ai-tools (#47)",
-        "at": "2026-11-01T12:28:30Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "f5914bff43d8bd73516d4d9550377685f6abe4b2",
-        "subject": "fix(deps): update dependency ee.schimke.composeai:compose-preview-daemon-bom to v3.27.2 (#46)",
-        "at": "2026-11-01T12:25:52Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "aa816bc4dcf94be46a1f37364080a608e301ede6",
-        "subject": "chore(deps): update compose-ai-tools (#44)",
-        "at": "2026-11-01T08:20:06Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "7ac80d608bb21fd9a715883471270fae24a8523e",
-        "subject": "fix(deps): update dependency ee.schimke.composeai:compose-preview-daemon-bom to v3.27.0 (#45)",
-        "at": "2026-11-01T08:17:24Z",
         "author": "renovate[bot]",
         "previewIds": [],
         "components": []
