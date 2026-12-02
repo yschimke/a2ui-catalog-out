@@ -1,11 +1,19 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-02T10:07:31.073Z",
+  "generatedAt": "2026-12-02T20:40:13.051Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/a2ui-catalog",
     "ref": "main",
     "events": [
+      {
+        "sha": "87b3c155c8b950c1f33c709f737d2698ffdc5b57",
+        "subject": "fix(deps): update kotlin to v2.5.0 (#100)",
+        "at": "2026-12-02T20:34:57Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "aab1a46d3f103f91c6783cee73df6a215a107fc4",
         "subject": "chore(deps): update A2UI CMP port to Compose Multiplatform 1.13.0 (cmp03) (#94)",
