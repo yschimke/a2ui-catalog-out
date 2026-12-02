@@ -7,7 +7,7 @@
     "ref": "main",
     "module": ":catalog"
   },
-  "generatedAt": "2026-12-02T10:23:05.248Z",
+  "generatedAt": "2026-12-02T20:47:33.693Z",
   "mappings": [
     {
       "componentId": "Button",
