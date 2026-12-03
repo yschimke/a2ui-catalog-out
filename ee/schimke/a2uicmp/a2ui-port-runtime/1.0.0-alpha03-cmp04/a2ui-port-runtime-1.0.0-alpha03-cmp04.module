@@ -1,0 +1,169 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "ee.schimke.a2uicmp",
+    "module": "a2ui-port-runtime",
+    "version": "1.0.0-alpha03-cmp04",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "metadataApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "a2ui-port-runtime-metadata-1.0.0-alpha03-cmp04.jar",
+          "url": "a2ui-port-runtime-1.0.0-alpha03-cmp04.jar",
+          "size": 8001,
+          "sha512": "5ef9e175ec21aad107dcd9b6b4e485b886a4c4f43c13d86d9ffae258e8a5b69b11b76079fbcf6d574ecf1bc107dd5910728665369419566cb6fb2d72c0c9220b",
+          "sha256": "a17d57b2474094df688fefaf2cf2182766d91a639ab7664b89320bed6560e4f3",
+          "sha1": "0b17d7cea902fdf48c1a03738e056c85e0a74fcb",
+          "md5": "ff24bcfa453f0ccbf4f4c9da9927fdf9"
+        }
+      ]
+    },
+    {
+      "name": "metadataSourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "files": [
+        {
+          "name": "a2ui-port-runtime-kotlin-1.0.0-alpha03-cmp04-sources.jar",
+          "url": "a2ui-port-runtime-1.0.0-alpha03-cmp04-sources.jar",
+          "size": 8769,
+          "sha512": "baec99d99b2624e6b7ca4eadb0184684dca4c9ce3dfef87e03178f267206e0fd550087a02d35125936b9f195d7e1f94633550fc4694613b12f33e6c226e6869d",
+          "sha256": "cd1e6f9aff80d944c1759351a00f67c83f7fe74b21f899e0c8f6a717192adffa",
+          "sha1": "b378b776b8ce5eab5d640c63cf5c7f7c987469a6",
+          "md5": "72d5d76af71ebd8ac1b06f9af31a66b3"
+        }
+      ]
+    },
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../a2ui-port-runtime-jvm/1.0.0-alpha03-cmp04/a2ui-port-runtime-jvm-1.0.0-alpha03-cmp04.module",
+        "group": "ee.schimke.a2uicmp",
+        "module": "a2ui-port-runtime-jvm",
+        "version": "1.0.0-alpha03-cmp04"
+      }
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../a2ui-port-runtime-jvm/1.0.0-alpha03-cmp04/a2ui-port-runtime-jvm-1.0.0-alpha03-cmp04.module",
+        "group": "ee.schimke.a2uicmp",
+        "module": "a2ui-port-runtime-jvm",
+        "version": "1.0.0-alpha03-cmp04"
+      }
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../a2ui-port-runtime-jvm/1.0.0-alpha03-cmp04/a2ui-port-runtime-jvm-1.0.0-alpha03-cmp04.module",
+        "group": "ee.schimke.a2uicmp",
+        "module": "a2ui-port-runtime-jvm",
+        "version": "1.0.0-alpha03-cmp04"
+      }
+    },
+    {
+      "name": "wasmJsApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "available-at": {
+        "url": "../../a2ui-port-runtime-wasm-js/1.0.0-alpha03-cmp04/a2ui-port-runtime-wasm-js-1.0.0-alpha03-cmp04.module",
+        "group": "ee.schimke.a2uicmp",
+        "module": "a2ui-port-runtime-wasm-js",
+        "version": "1.0.0-alpha03-cmp04"
+      }
+    },
+    {
+      "name": "wasmJsRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "available-at": {
+        "url": "../../a2ui-port-runtime-wasm-js/1.0.0-alpha03-cmp04/a2ui-port-runtime-wasm-js-1.0.0-alpha03-cmp04.module",
+        "group": "ee.schimke.a2uicmp",
+        "module": "a2ui-port-runtime-wasm-js",
+        "version": "1.0.0-alpha03-cmp04"
+      }
+    },
+    {
+      "name": "wasmJsSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "available-at": {
+        "url": "../../a2ui-port-runtime-wasm-js/1.0.0-alpha03-cmp04/a2ui-port-runtime-wasm-js-1.0.0-alpha03-cmp04.module",
+        "group": "ee.schimke.a2uicmp",
+        "module": "a2ui-port-runtime-wasm-js",
+        "version": "1.0.0-alpha03-cmp04"
+      }
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../material3-a2ui/1.0.0-alpha03-cmp04/material3-a2ui-1.0.0-alpha03-cmp04.module",
+    "group": "ee.schimke.a2uicmp",
+    "module": "material3-a2ui",
+    "version": "1.0.0-alpha03-cmp04",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "ee.schimke.a2uicmp",
+          "module": "a2ui-model",
+          "version": {
+            "requires": "1.0.0-alpha03-cmp04"
+          }
+        },
+        {
+          "group": "ee.schimke.a2uicmp",
+          "module": "a2ui-compose-runtime",
+          "version": {
+            "requires": "1.0.0-alpha03-cmp04"
+          }
+        },
+        {
+          "group": "ee.schimke.a2uicmp",
+          "module": "a2ui-compose-ui",
+          "version": {
+            "requires": "1.0.0-alpha03-cmp04"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.animation",
+          "module": "animation",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "material3-a2ui-jvm-1.0.0-alpha03-cmp04.jar",
+          "url": "material3-a2ui-jvm-1.0.0-alpha03-cmp04.jar",
+          "size": 502518,
+          "sha512": "9a0b77fe514914ebb13246e656882b12bbf5be4d7dbb1a8725832efab043af294e255e9576d1e0dbed287797f16625cfea7a5f8d6a7b79dc4204c88d95aa03d9",
+          "sha256": "0f6fb6e079c280e38f29a87a4f27fab0b1667a9437184264c8b21f6e75798cce",
+          "sha1": "f8c2f8d7640f693453ed559fdaa6b5664f9aca1d",
+          "md5": "c4ef0360f4abc985f3e7507e6ee6bcf5"
+        }
+      ]
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "ee.schimke.a2uicmp",
+          "module": "a2ui-model",
+          "version": {
+            "requires": "1.0.0-alpha03-cmp04"
+          }
+        },
+        {
+          "group": "ee.schimke.a2uicmp",
+          "module": "a2ui-compose-runtime",
+          "version": {
+            "requires": "1.0.0-alpha03-cmp04"
+          }
+        },
+        {
+          "group": "ee.schimke.a2uicmp",
+          "module": "a2ui-compose-ui",
+          "version": {
+            "requires": "1.0.0-alpha03-cmp04"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.animation",
+          "module": "animation",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        },
+        {
+          "group": "ee.schimke.a2uicmp",
+          "module": "a2ui-port-runtime",
+          "version": {
+            "requires": "1.0.0-alpha03-cmp04"
+          }
+        },
+        {
+          "group": "ee.schimke.a2uicmp",
+          "module": "a2ui-engine",
+          "version": {
+            "requires": "1.0.0-alpha03-cmp04"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.foundation",
+          "module": "foundation",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.material3",
+          "module": "material3",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.ui",
+          "module": "ui",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "androidx.collection",
+          "module": "collection",
+          "version": {
+            "requires": "1.7.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "material3-a2ui-jvm-1.0.0-alpha03-cmp04.jar",
+          "url": "material3-a2ui-jvm-1.0.0-alpha03-cmp04.jar",
+          "size": 502518,
+          "sha512": "9a0b77fe514914ebb13246e656882b12bbf5be4d7dbb1a8725832efab043af294e255e9576d1e0dbed287797f16625cfea7a5f8d6a7b79dc4204c88d95aa03d9",
+          "sha256": "0f6fb6e079c280e38f29a87a4f27fab0b1667a9437184264c8b21f6e75798cce",
+          "sha1": "f8c2f8d7640f693453ed559fdaa6b5664f9aca1d",
+          "md5": "c4ef0360f4abc985f3e7507e6ee6bcf5"
+        }
+      ]
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "material3-a2ui-jvm-1.0.0-alpha03-cmp04-sources.jar",
+          "url": "material3-a2ui-jvm-1.0.0-alpha03-cmp04-sources.jar",
+          "size": 128467,
+          "sha512": "2ba117a486ecc9f007c104563b0ef6982954e37545aa9ba333838ef8ce0aa7897101abd45424aba78e26e11f1d0032de8d47354de6de00e60cacc5b8fbbc226e",
+          "sha256": "698e8d0a509c6593d98013fb82f5e78395bb6f32f8a8c7832844bfe9bd49d4c3",
+          "sha1": "ca4496ba606491369251b4803b1054b47dba824c",
+          "md5": "5fdbc0a9275bf578abbe95eaf14ef0f8"
+        }
+      ]
+    }
+  ]
+}
