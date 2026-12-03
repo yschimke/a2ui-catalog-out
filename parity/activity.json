@@ -1,11 +1,27 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-03T07:06:33.008Z",
+  "generatedAt": "2026-12-03T09:40:38.205Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/a2ui-catalog",
     "ref": "main",
     "events": [
+      {
+        "sha": "2daa2c923118feb237c46ee7f65a3b2bc4346802",
+        "subject": "fix(deps): update a2ui to 1.0.0-alpha03 (#104)",
+        "at": "2026-12-03T09:35:18Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "caa69ba6179f1968f4bc51cc1b4587325838d023",
+        "subject": "docs(agents): tell Codex review to ignore its own sandbox commit identity (#103)",
+        "at": "2026-12-03T08:18:09Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "61e8c3a222d85a93c835ef2ba002521fbb4b4cc4",
         "subject": "chore(deps): update A2UI CMP port to 1.0.0-alpha03 (cmp04) (#101)",
