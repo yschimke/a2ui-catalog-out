@@ -1,11 +1,19 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-02T20:40:13.051Z",
+  "generatedAt": "2026-12-03T07:06:33.008Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/a2ui-catalog",
     "ref": "main",
     "events": [
+      {
+        "sha": "61e8c3a222d85a93c835ef2ba002521fbb4b4cc4",
+        "subject": "chore(deps): update A2UI CMP port to 1.0.0-alpha03 (cmp04) (#101)",
+        "at": "2026-12-03T07:01:21Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "87b3c155c8b950c1f33c709f737d2698ffdc5b57",
         "subject": "fix(deps): update kotlin to v2.5.0 (#100)",
