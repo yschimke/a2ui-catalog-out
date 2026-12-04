@@ -1,11 +1,19 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-03T09:40:38.205Z",
+  "generatedAt": "2026-12-04T12:42:56.176Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/a2ui-catalog",
     "ref": "main",
     "events": [
+      {
+        "sha": "57cd321a45341b0d47f2bd0082ca4ce0babb7fb0",
+        "subject": "fix(deps): update dependency ee.schimke.composeai:compose-preview-daemon-bom to v3.30.2 (#105)",
+        "at": "2026-12-04T12:36:58Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "2daa2c923118feb237c46ee7f65a3b2bc4346802",
         "subject": "fix(deps): update a2ui to 1.0.0-alpha03 (#104)",
