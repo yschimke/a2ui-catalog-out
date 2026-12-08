@@ -7,140 +7,140 @@
 </defs>
 <g transform="translate(0, 0)">
   <g id="Root">
-    <g id="ReusableComposeNode">
+    <g id="Box">
         <rect x="0" y="0" width="1081" height="2401" fill="#FFFFFF"/>
-      <g id="ReusableComposeNode">
+      <g id="Column">
         <clipPath id="clip-0"><rect x="42" y="21" width="997" height="630" rx="42" ry="42"/></clipPath>
-        <g id="ReusableComposeNode" filter="url(#shadow-3)">
+        <g id="Box" filter="url(#shadow-3)">
           <rect x="42" y="21" width="997" height="630" rx="42" ry="42" fill="#FAFAFA"/>
           <g clip-path="url(#clip-0)">
-            <g id="ReusableComposeNode">
+            <g id="Box">
               <image href="button.figma-raster/11.png" x="42" y="21" width="997" height="630"/>
-              <g id="ReusableComposeNode">
+              <g id="Box">
                 <rect x="285" y="284" width="512" height="105" rx="52.5" ry="52.5" fill="#144D2A"/>
-                <g id="ReusableComposeNode">
+                <g id="BasicText">
                   <text x="348" y="350.99" font-size="42" font-family="Roboto" font-weight="400" letter-spacing="1.31" fill="#FFFFFF">Confirm &amp; Continue</text>
                 </g>
               </g>
             </g>
           </g>
         </g>
-        <g id="ReusableComposeNode">
+        <g id="BasicText">
           <text x="42" y="738.99" font-size="42" font-family="Roboto" font-weight="500" letter-spacing="0.53" fill="#1A1C16">Button</text>
         </g>
-        <g id="ReusableComposeNode">
-          <g id="ReusableComposeNode">
+        <g id="Column">
+          <g id="Box">
             <rect x="42" y="777" width="997" height="342" rx="42" ry="42" fill="#FAFAFA"/>
-            <g id="ReusableComposeNode">
-              <g id="ReusableComposeNode">
+            <g id="Column">
+              <g id="BasicText">
                 <text x="84" y="857.92" font-size="36.75" font-family="Roboto" font-weight="600" letter-spacing="0.26" fill="#144D2A">Button Style Variant</text>
               </g>
-              <g id="ReusableComposeNode">
+              <g id="Spacer">
               </g>
-              <g id="ReusableComposeNode">
+              <g id="BasicText">
                 <text x="84" y="908.86" font-size="31.5" font-family="Roboto" font-weight="400" letter-spacing="1.05" fill="#494949">Visual importance and style tier</text>
               </g>
-              <g id="ReusableComposeNode">
+              <g id="Spacer">
               </g>
-              <g id="ReusableComposeNode">
-                <g id="ReusableComposeNode">
+              <g id="FlowRow">
+                <g id="Box">
                   <rect x="85" y="973" width="187" height="82" rx="41" ry="41" fill="none" stroke="#C5C6CA" stroke-width="2.62"/>
-                  <g id="ReusableComposeNode">
-                    <g id="ReusableComposeNode">
+                  <g id="Row">
+                    <g id="Spacer">
                     </g>
-                    <g id="ReusableComposeNode">
+                    <g id="BasicText">
                       <text x="126" y="1024.86" font-size="31.5" font-family="Roboto" font-weight="400" letter-spacing="1.31" fill="#494949">default</text>
                     </g>
-                    <g id="ReusableComposeNode">
+                    <g id="Spacer">
                     </g>
                   </g>
                 </g>
-                <g id="ReusableComposeNode">
+                <g id="Box">
                   <rect x="294" y="972" width="200" height="84" rx="42" ry="42" fill="#E4F8F5"/>
-                  <g id="ReusableComposeNode">
-                    <g id="ReusableComposeNode">
+                  <g id="Row">
+                    <g id="Spacer">
                     </g>
-                    <g id="ReusableComposeNode">
+                    <g id="BasicText">
                       <text x="336" y="1024.86" font-size="31.5" font-family="Roboto" font-weight="600" letter-spacing="1.31" fill="#005E53">primary</text>
                     </g>
-                    <g id="ReusableComposeNode">
+                    <g id="Spacer">
                     </g>
                   </g>
                 </g>
-                <g id="ReusableComposeNode">
+                <g id="Box">
                   <rect x="516" y="973" width="241" height="82" rx="41" ry="41" fill="none" stroke="#C5C6CA" stroke-width="2.62"/>
-                  <g id="ReusableComposeNode">
-                    <g id="ReusableComposeNode">
+                  <g id="Row">
+                    <g id="Spacer">
                     </g>
-                    <g id="ReusableComposeNode">
+                    <g id="BasicText">
                       <text x="557" y="1024.86" font-size="31.5" font-family="Roboto" font-weight="400" letter-spacing="1.31" fill="#494949">borderless</text>
                     </g>
-                    <g id="ReusableComposeNode">
+                    <g id="Spacer">
                     </g>
                   </g>
                 </g>
               </g>
             </g>
           </g>
-          <g id="ReusableComposeNode">
+          <g id="Spacer">
           </g>
-          <g id="ReusableComposeNode">
+          <g id="Box">
             <rect x="42" y="1151" width="997" height="342" rx="42" ry="42" fill="#FAFAFA"/>
-            <g id="ReusableComposeNode">
-              <g id="ReusableComposeNode">
+            <g id="Column">
+              <g id="BasicText">
                 <text x="84" y="1231.92" font-size="36.75" font-family="Roboto" font-weight="600" letter-spacing="0.26" fill="#144D2A">Content Type</text>
               </g>
-              <g id="ReusableComposeNode">
+              <g id="Spacer">
               </g>
-              <g id="ReusableComposeNode">
+              <g id="BasicText">
                 <text x="84" y="1282.86" font-size="31.5" font-family="Roboto" font-weight="400" letter-spacing="1.05" fill="#494949">Child element embedded inside the button</text>
               </g>
-              <g id="ReusableComposeNode">
+              <g id="Spacer">
               </g>
-              <g id="ReusableComposeNode">
-                <g id="ReusableComposeNode">
+              <g id="FlowRow">
+                <g id="Box">
                   <rect x="84" y="1346" width="242" height="84" rx="42" ry="42" fill="#E4F8F5"/>
-                  <g id="ReusableComposeNode">
-                    <g id="ReusableComposeNode">
+                  <g id="Row">
+                    <g id="Spacer">
                     </g>
-                    <g id="ReusableComposeNode">
+                    <g id="BasicText">
                       <text x="126" y="1398.86" font-size="31.5" font-family="Roboto" font-weight="600" letter-spacing="1.31" fill="#005E53">Text Label</text>
                     </g>
-                    <g id="ReusableComposeNode">
+                    <g id="Spacer">
                     </g>
                   </g>
                 </g>
-                <g id="ReusableComposeNode">
+                <g id="Box">
                   <rect x="348" y="1347" width="222" height="82" rx="41" ry="41" fill="none" stroke="#C5C6CA" stroke-width="2.62"/>
-                  <g id="ReusableComposeNode">
-                    <g id="ReusableComposeNode">
+                  <g id="Row">
+                    <g id="Spacer">
                     </g>
-                    <g id="ReusableComposeNode">
+                    <g id="BasicText">
                       <text x="389" y="1398.86" font-size="31.5" font-family="Roboto" font-weight="400" letter-spacing="1.31" fill="#494949">Icon Only</text>
                     </g>
-                    <g id="ReusableComposeNode">
+                    <g id="Spacer">
                     </g>
                   </g>
                 </g>
               </g>
             </g>
           </g>
-          <g id="ReusableComposeNode">
+          <g id="Spacer">
           </g>
-          <g id="ReusableComposeNode">
+          <g id="Box">
               <rect x="42" y="1525" width="997" height="384" rx="42" ry="42" fill="#FAFAFA"/>
-            <g id="ReusableComposeNode">
-              <g id="ReusableComposeNode">
+            <g id="Column">
+              <g id="BasicText">
                 <text x="84" y="1605.92" font-size="36.75" font-family="Roboto" font-weight="600" letter-spacing="0.26" fill="#144D2A">Label Text</text>
               </g>
-              <g id="ReusableComposeNode">
+              <g id="Spacer">
               </g>
-              <g id="ReusableComposeNode">
+              <g id="BasicText">
                 <text x="84" y="1656.86" font-size="31.5" font-family="Roboto" font-weight="400" letter-spacing="1.05" fill="#494949">The text to display on the button</text>
               </g>
-              <g id="ReusableComposeNode">
+              <g id="Spacer">
               </g>
-              <g id="ReusableComposeNode">
+              <g id="CutoutTextFieldLayout">
                 <image href="button.figma-raster/83.png" x="84" y="1720" width="913" height="147"/>
               </g>
             </g>

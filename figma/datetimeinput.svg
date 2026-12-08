@@ -7,43 +7,43 @@
 </defs>
 <g transform="translate(0, 0)">
   <g id="Root">
-    <g id="ReusableComposeNode">
+    <g id="Box">
         <rect x="0" y="0" width="1081" height="2401" fill="#FFFFFF"/>
-      <g id="ReusableComposeNode">
+      <g id="Column">
         <clipPath id="clip-0"><rect x="42" y="21" width="997" height="630" rx="42" ry="42"/></clipPath>
-        <g id="ReusableComposeNode" filter="url(#shadow-3)">
+        <g id="Box" filter="url(#shadow-3)">
           <rect x="42" y="21" width="997" height="630" rx="42" ry="42" fill="#FAFAFA"/>
           <g clip-path="url(#clip-0)">
-            <g id="ReusableComposeNode">
+            <g id="Box">
               <image href="datetimeinput.figma-raster/339.png" x="42" y="21" width="997" height="630"/>
-              <g id="ReusableComposeNode">
-                <g id="ReusableComposeNode">
+              <g id="Column">
+                <g id="BasicText">
                   <text x="84" y="279.92" font-size="36.75" font-family="Roboto" font-weight="400" letter-spacing="0.53" fill="#1D1D1D">Select Appointment</text>
                 </g>
-                <g id="ReusableComposeNode">
-                  <g id="ReusableComposeNode">
+                <g id="Row">
+                  <g id="Box">
                     <rect x="85" y="327" width="273" height="82" rx="20" ry="20" fill="none" stroke="#C5C6CA" stroke-width="2.62"/>
-                    <g id="ReusableComposeNode">
-                      <g id="ReusableComposeNode">
+                    <g id="Row">
+                      <g id="Spacer">
                       </g>
-                      <g id="ReusableComposeNode">
+                      <g id="BasicText">
                         <text x="126" y="380.92" font-size="36.75" font-family="Roboto" font-weight="500" letter-spacing="0.26" fill="#1D1D1D">Sep 3, 2026</text>
                       </g>
-                      <g id="ReusableComposeNode">
+                      <g id="Spacer">
                       </g>
                     </g>
                   </g>
-                  <g id="ReusableComposeNode">
+                  <g id="Spacer">
                   </g>
-                  <g id="ReusableComposeNode">
+                  <g id="Box">
                     <rect x="777" y="327" width="219" height="82" rx="20" ry="20" fill="none" stroke="#C5C6CA" stroke-width="2.62"/>
-                    <g id="ReusableComposeNode">
-                      <g id="ReusableComposeNode">
+                    <g id="Row">
+                      <g id="Spacer">
                       </g>
-                      <g id="ReusableComposeNode">
+                      <g id="BasicText">
                         <text x="818" y="380.92" font-size="36.75" font-family="Roboto" font-weight="500" letter-spacing="0.26" fill="#1D1D1D">2:30 PM</text>
                       </g>
-                      <g id="ReusableComposeNode">
+                      <g id="Spacer">
                       </g>
                     </g>
                   </g>
@@ -52,132 +52,132 @@
             </g>
           </g>
         </g>
-        <g id="ReusableComposeNode">
+        <g id="BasicText">
           <text x="42" y="738.99" font-size="42" font-family="Roboto" font-weight="500" letter-spacing="0.53" fill="#1A1C16">DateTimeInput</text>
         </g>
-        <g id="ReusableComposeNode">
-          <g id="ReusableComposeNode">
+        <g id="Column">
+          <g id="Box">
             <rect x="42" y="777" width="997" height="342" rx="42" ry="42" fill="#FAFAFA"/>
-            <g id="ReusableComposeNode">
-              <g id="ReusableComposeNode">
+            <g id="Column">
+              <g id="BasicText">
                 <text x="84" y="857.92" font-size="36.75" font-family="Roboto" font-weight="600" letter-spacing="0.26" fill="#144D2A">Input Mode</text>
               </g>
-              <g id="ReusableComposeNode">
+              <g id="Spacer">
               </g>
-              <g id="ReusableComposeNode">
+              <g id="BasicText">
                 <text x="84" y="908.86" font-size="31.5" font-family="Roboto" font-weight="400" letter-spacing="1.05" fill="#494949">Configures date and time picker capabilities</text>
               </g>
-              <g id="ReusableComposeNode">
+              <g id="Spacer">
               </g>
-              <g id="ReusableComposeNode">
-                <g id="ReusableComposeNode">
+              <g id="FlowRow">
+                <g id="Box">
                   <rect x="85" y="973" width="226" height="82" rx="41" ry="41" fill="none" stroke="#C5C6CA" stroke-width="2.62"/>
-                  <g id="ReusableComposeNode">
-                    <g id="ReusableComposeNode">
+                  <g id="Row">
+                    <g id="Spacer">
                     </g>
-                    <g id="ReusableComposeNode">
+                    <g id="BasicText">
                       <text x="126" y="1024.86" font-size="31.5" font-family="Roboto" font-weight="400" letter-spacing="1.31" fill="#494949">Date Only</text>
                     </g>
-                    <g id="ReusableComposeNode">
+                    <g id="Spacer">
                     </g>
                   </g>
                 </g>
-                <g id="ReusableComposeNode">
+                <g id="Box">
                   <rect x="334" y="973" width="233" height="82" rx="41" ry="41" fill="none" stroke="#C5C6CA" stroke-width="2.62"/>
-                  <g id="ReusableComposeNode">
-                    <g id="ReusableComposeNode">
+                  <g id="Row">
+                    <g id="Spacer">
                     </g>
-                    <g id="ReusableComposeNode">
+                    <g id="BasicText">
                       <text x="375" y="1024.86" font-size="31.5" font-family="Roboto" font-weight="400" letter-spacing="1.31" fill="#494949">Time Only</text>
                     </g>
-                    <g id="ReusableComposeNode">
+                    <g id="Spacer">
                     </g>
                   </g>
                 </g>
-                <g id="ReusableComposeNode">
+                <g id="Box">
                   <rect x="589" y="972" width="269" height="84" rx="42" ry="42" fill="#E4F8F5"/>
-                  <g id="ReusableComposeNode">
-                    <g id="ReusableComposeNode">
+                  <g id="Row">
+                    <g id="Spacer">
                     </g>
-                    <g id="ReusableComposeNode">
+                    <g id="BasicText">
                       <text x="631" y="1024.86" font-size="31.5" font-family="Roboto" font-weight="600" letter-spacing="1.31" fill="#005E53">Date &amp; Time</text>
                     </g>
-                    <g id="ReusableComposeNode">
+                    <g id="Spacer">
                     </g>
                   </g>
                 </g>
               </g>
             </g>
           </g>
-          <g id="ReusableComposeNode">
+          <g id="Spacer">
           </g>
-          <g id="ReusableComposeNode">
+          <g id="Box">
               <rect x="42" y="1151" width="997" height="384" rx="42" ry="42" fill="#FAFAFA"/>
-            <g id="ReusableComposeNode">
-              <g id="ReusableComposeNode">
+            <g id="Column">
+              <g id="BasicText">
                 <text x="84" y="1231.92" font-size="36.75" font-family="Roboto" font-weight="600" letter-spacing="0.26" fill="#144D2A">Label</text>
               </g>
-              <g id="ReusableComposeNode">
+              <g id="Spacer">
               </g>
-              <g id="ReusableComposeNode">
+              <g id="BasicText">
                 <text x="84" y="1282.86" font-size="31.5" font-family="Roboto" font-weight="400" letter-spacing="1.05" fill="#494949">Prompt text displayed for the date time input</text>
               </g>
-              <g id="ReusableComposeNode">
+              <g id="Spacer">
               </g>
-              <g id="ReusableComposeNode">
+              <g id="CutoutTextFieldLayout">
                 <image href="datetimeinput.figma-raster/385.png" x="84" y="1346" width="913" height="147"/>
               </g>
             </g>
           </g>
-          <g id="ReusableComposeNode">
+          <g id="Spacer">
           </g>
-          <g id="ReusableComposeNode">
+          <g id="Box">
             <rect x="42" y="1567" width="997" height="489" rx="42" ry="42" fill="#FAFAFA"/>
-            <g id="ReusableComposeNode">
-              <g id="ReusableComposeNode">
+            <g id="Column">
+              <g id="BasicText">
                 <text x="84" y="1647.92" font-size="36.75" font-family="Roboto" font-weight="600" letter-spacing="0.26" fill="#144D2A">Value (ISO 8601)</text>
               </g>
-              <g id="ReusableComposeNode">
+              <g id="Spacer">
               </g>
-              <g id="ReusableComposeNode">
+              <g id="BasicText">
                 <text x="84" y="1698.86" font-size="31.5" font-family="Roboto" font-weight="400" letter-spacing="1.05" fill="#494949">Preset date-time string in A2UI data model</text>
               </g>
-              <g id="ReusableComposeNode">
+              <g id="Spacer">
               </g>
-              <g id="ReusableComposeNode">
-                <g id="ReusableComposeNode">
+              <g id="FlowRow">
+                <g id="Box">
                   <rect x="84" y="1762" width="436" height="84" rx="42" ry="42" fill="#E4F8F5"/>
-                  <g id="ReusableComposeNode">
-                    <g id="ReusableComposeNode">
+                  <g id="Row">
+                    <g id="Spacer">
                     </g>
-                    <g id="ReusableComposeNode">
+                    <g id="BasicText">
                       <text x="126" y="1814.86" font-size="31.5" font-family="Roboto" font-weight="600" letter-spacing="1.31" fill="#005E53">2026-09-03T14:30:00Z</text>
                     </g>
-                    <g id="ReusableComposeNode">
+                    <g id="Spacer">
                     </g>
                   </g>
                 </g>
-                <g id="ReusableComposeNode">
+                <g id="Box">
                   <rect x="542" y="1763" width="418" height="82" rx="41" ry="41" fill="none" stroke="#C5C6CA" stroke-width="2.62"/>
-                  <g id="ReusableComposeNode">
-                    <g id="ReusableComposeNode">
+                  <g id="Row">
+                    <g id="Spacer">
                     </g>
-                    <g id="ReusableComposeNode">
+                    <g id="BasicText">
                       <text x="583" y="1814.86" font-size="31.5" font-family="Roboto" font-weight="400" letter-spacing="1.31" fill="#494949">2026-12-25T09:00:00Z</text>
                     </g>
-                    <g id="ReusableComposeNode">
+                    <g id="Spacer">
                     </g>
                   </g>
                 </g>
-                <g id="ReusableComposeNode">
+                <g id="Box">
                   <rect x="85" y="1910" width="418" height="82" rx="41" ry="41" fill="none" stroke="#C5C6CA" stroke-width="2.62"/>
-                  <g id="ReusableComposeNode">
-                    <g id="ReusableComposeNode">
+                  <g id="Row">
+                    <g id="Spacer">
                     </g>
-                    <g id="ReusableComposeNode">
+                    <g id="BasicText">
                       <text x="126" y="1961.86" font-size="31.5" font-family="Roboto" font-weight="400" letter-spacing="1.31" fill="#494949">2027-01-01T00:00:00Z</text>
                     </g>
-                    <g id="ReusableComposeNode">
+                    <g id="Spacer">
                     </g>
                   </g>
                 </g>

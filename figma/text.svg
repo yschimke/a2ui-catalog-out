@@ -7,142 +7,142 @@
 </defs>
 <g transform="translate(0, 0)">
   <g id="Root">
-    <g id="ReusableComposeNode">
+    <g id="Box">
         <rect x="0" y="0" width="1081" height="2401" fill="#FFFFFF"/>
-      <g id="ReusableComposeNode">
+      <g id="Column">
         <clipPath id="clip-0"><rect x="42" y="21" width="997" height="630" rx="42" ry="42"/></clipPath>
-        <g id="ReusableComposeNode" filter="url(#shadow-3)">
+        <g id="Box" filter="url(#shadow-3)">
           <rect x="42" y="21" width="997" height="630" rx="42" ry="42" fill="#FAFAFA"/>
           <g clip-path="url(#clip-0)">
-            <g id="ReusableComposeNode">
+            <g id="Box">
               <image href="text.figma-raster/859.png" x="42" y="21" width="997" height="630"/>
-              <g id="ReusableComposeNode">
+              <g id="BasicText">
                 <text font-size="63" font-family="Roboto" font-weight="400" fill="#1D1D1D"><tspan x="84" y="278" textLength="656" lengthAdjust="spacing">A2UI brings declarative,</tspan><tspan x="84" y="362" textLength="871" lengthAdjust="spacing">cross-platform UI generation to</tspan><tspan x="84" y="446" textLength="579" lengthAdjust="spacing">autonomous agents.</tspan></text>
               </g>
             </g>
           </g>
         </g>
-        <g id="ReusableComposeNode">
+        <g id="BasicText">
           <text x="42" y="738.99" font-size="42" font-family="Roboto" font-weight="500" letter-spacing="0.53" fill="#1A1C16">Text</text>
         </g>
-        <g id="ReusableComposeNode">
-          <g id="ReusableComposeNode">
+        <g id="Column">
+          <g id="Box">
             <rect x="42" y="777" width="997" height="489" rx="42" ry="42" fill="#FAFAFA"/>
-            <g id="ReusableComposeNode">
-              <g id="ReusableComposeNode">
+            <g id="Column">
+              <g id="BasicText">
                 <text x="84" y="857.92" font-size="36.75" font-family="Roboto" font-weight="600" letter-spacing="0.26" fill="#144D2A">Typography Variant</text>
               </g>
-              <g id="ReusableComposeNode">
+              <g id="Spacer">
               </g>
-              <g id="ReusableComposeNode">
+              <g id="BasicText">
                 <text x="84" y="908.86" font-size="31.5" font-family="Roboto" font-weight="400" letter-spacing="1.05" fill="#494949">Text style and hierarchical scale</text>
               </g>
-              <g id="ReusableComposeNode">
+              <g id="Spacer">
               </g>
-              <g id="ReusableComposeNode">
-                <g id="ReusableComposeNode">
+              <g id="FlowRow">
+                <g id="Box">
                   <rect x="88" y="973" width="119" height="82" rx="41" ry="41" fill="none" stroke="#C5C6CA" stroke-width="2.62"/>
-                  <g id="ReusableComposeNode">
-                    <g id="ReusableComposeNode">
+                  <g id="Row">
+                    <g id="Spacer">
                     </g>
-                    <g id="ReusableComposeNode">
+                    <g id="BasicText">
                       <text x="129" y="1024.86" font-size="31.5" font-family="Roboto" font-weight="400" letter-spacing="1.31" fill="#494949">h1</text>
                     </g>
-                    <g id="ReusableComposeNode">
+                    <g id="Spacer">
                     </g>
                   </g>
                 </g>
-                <g id="ReusableComposeNode">
+                <g id="Box">
                   <rect x="235" y="973" width="119" height="82" rx="41" ry="41" fill="none" stroke="#C5C6CA" stroke-width="2.62"/>
-                  <g id="ReusableComposeNode">
-                    <g id="ReusableComposeNode">
+                  <g id="Row">
+                    <g id="Spacer">
                     </g>
-                    <g id="ReusableComposeNode">
+                    <g id="BasicText">
                       <text x="276" y="1024.86" font-size="31.5" font-family="Roboto" font-weight="400" letter-spacing="1.31" fill="#494949">h2</text>
                     </g>
-                    <g id="ReusableComposeNode">
+                    <g id="Spacer">
                     </g>
                   </g>
                 </g>
-                <g id="ReusableComposeNode">
+                <g id="Box">
                   <rect x="380" y="972" width="122" height="84" rx="42" ry="42" fill="#E4F8F5"/>
-                  <g id="ReusableComposeNode">
-                    <g id="ReusableComposeNode">
+                  <g id="Row">
+                    <g id="Spacer">
                     </g>
-                    <g id="ReusableComposeNode">
+                    <g id="BasicText">
                       <text x="422" y="1024.86" font-size="31.5" font-family="Roboto" font-weight="600" letter-spacing="1.31" fill="#005E53">h3</text>
                     </g>
-                    <g id="ReusableComposeNode">
+                    <g id="Spacer">
                     </g>
                   </g>
                 </g>
-                <g id="ReusableComposeNode">
+                <g id="Box">
                   <rect x="529" y="973" width="119" height="82" rx="41" ry="41" fill="none" stroke="#C5C6CA" stroke-width="2.62"/>
-                  <g id="ReusableComposeNode">
-                    <g id="ReusableComposeNode">
+                  <g id="Row">
+                    <g id="Spacer">
                     </g>
-                    <g id="ReusableComposeNode">
+                    <g id="BasicText">
                       <text x="570" y="1024.86" font-size="31.5" font-family="Roboto" font-weight="400" letter-spacing="1.31" fill="#494949">h4</text>
                     </g>
-                    <g id="ReusableComposeNode">
+                    <g id="Spacer">
                     </g>
                   </g>
                 </g>
-                <g id="ReusableComposeNode">
+                <g id="Box">
                   <rect x="676" y="973" width="119" height="82" rx="41" ry="41" fill="none" stroke="#C5C6CA" stroke-width="2.62"/>
-                  <g id="ReusableComposeNode">
-                    <g id="ReusableComposeNode">
+                  <g id="Row">
+                    <g id="Spacer">
                     </g>
-                    <g id="ReusableComposeNode">
+                    <g id="BasicText">
                       <text x="717" y="1024.86" font-size="31.5" font-family="Roboto" font-weight="400" letter-spacing="1.31" fill="#494949">h5</text>
                     </g>
-                    <g id="ReusableComposeNode">
+                    <g id="Spacer">
                     </g>
                   </g>
                 </g>
-                <g id="ReusableComposeNode">
+                <g id="Box">
                   <rect x="85" y="1120" width="194" height="82" rx="41" ry="41" fill="none" stroke="#C5C6CA" stroke-width="2.62"/>
-                  <g id="ReusableComposeNode">
-                    <g id="ReusableComposeNode">
+                  <g id="Row">
+                    <g id="Spacer">
                     </g>
-                    <g id="ReusableComposeNode">
+                    <g id="BasicText">
                       <text x="126" y="1171.86" font-size="31.5" font-family="Roboto" font-weight="400" letter-spacing="1.31" fill="#494949">caption</text>
                     </g>
-                    <g id="ReusableComposeNode">
+                    <g id="Spacer">
                     </g>
                   </g>
                 </g>
-                <g id="ReusableComposeNode">
+                <g id="Box">
                   <rect x="302" y="1120" width="154" height="82" rx="41" ry="41" fill="none" stroke="#C5C6CA" stroke-width="2.62"/>
-                  <g id="ReusableComposeNode">
-                    <g id="ReusableComposeNode">
+                  <g id="Row">
+                    <g id="Spacer">
                     </g>
-                    <g id="ReusableComposeNode">
+                    <g id="BasicText">
                       <text x="343" y="1171.86" font-size="31.5" font-family="Roboto" font-weight="400" letter-spacing="1.31" fill="#494949">body</text>
                     </g>
-                    <g id="ReusableComposeNode">
+                    <g id="Spacer">
                     </g>
                   </g>
                 </g>
               </g>
             </g>
           </g>
-          <g id="ReusableComposeNode">
+          <g id="Spacer">
           </g>
-          <g id="ReusableComposeNode">
+          <g id="Box">
               <rect x="42" y="1298" width="997" height="447" rx="42" ry="42" fill="#FAFAFA"/>
-            <g id="ReusableComposeNode">
-              <g id="ReusableComposeNode">
+            <g id="Column">
+              <g id="BasicText">
                 <text x="84" y="1378.92" font-size="36.75" font-family="Roboto" font-weight="600" letter-spacing="0.26" fill="#144D2A">Text Content</text>
               </g>
-              <g id="ReusableComposeNode">
+              <g id="Spacer">
               </g>
-              <g id="ReusableComposeNode">
+              <g id="BasicText">
                 <text x="84" y="1429.86" font-size="31.5" font-family="Roboto" font-weight="400" letter-spacing="1.05" fill="#494949">The string literal to display</text>
               </g>
-              <g id="ReusableComposeNode">
+              <g id="Spacer">
               </g>
-              <g id="ReusableComposeNode">
+              <g id="CutoutTextFieldLayout">
                 <image href="text.figma-raster/937.png" x="84" y="1493" width="913" height="210"/>
               </g>
             </g>

@@ -7,74 +7,74 @@
 </defs>
 <g transform="translate(0, 0)">
   <g id="Root">
-    <g id="ReusableComposeNode">
+    <g id="Box">
       <rect x="0" y="0" width="1081" height="2401" fill="#FFFFFF"/>
-      <g id="ReusableComposeNode">
+      <g id="Column">
         <clipPath id="clip-0"><rect x="42" y="21" width="997" height="630" rx="42" ry="42"/></clipPath>
-        <g id="ReusableComposeNode" filter="url(#shadow-3)">
+        <g id="Box" filter="url(#shadow-3)">
           <rect x="42" y="21" width="997" height="630" rx="42" ry="42" fill="#FAFAFA"/>
           <g clip-path="url(#clip-0)">
-            <g id="ReusableComposeNode">
+            <g id="Box">
               <image href="modal.figma-raster/808.png" x="42" y="21" width="997" height="630"/>
-              <g id="ReusableComposeNode">
+              <g id="Box">
                 <rect x="320" y="284" width="442" height="105" rx="52.5" ry="52.5" fill="#144D2A"/>
-                <g id="ReusableComposeNode">
+                <g id="BasicText">
                   <text x="383" y="350.99" font-size="42" font-family="Roboto" font-weight="400" letter-spacing="1.31" fill="#FFFFFF">Delete Project...</text>
                 </g>
               </g>
             </g>
           </g>
         </g>
-        <g id="ReusableComposeNode">
+        <g id="BasicText">
           <text x="42" y="738.99" font-size="42" font-family="Roboto" font-weight="500" letter-spacing="0.53" fill="#1A1C16">Modal</text>
         </g>
-        <g id="ReusableComposeNode">
+        <g id="Box">
           <rect x="42" y="777" width="997" height="384" rx="42" ry="42" fill="#FAFAFA"/>
-          <g id="ReusableComposeNode">
-            <g id="ReusableComposeNode">
+          <g id="Column">
+            <g id="BasicText">
               <text x="84" y="857.92" font-size="36.75" font-family="Roboto" font-weight="600" letter-spacing="0.26" fill="#144D2A">Modal Dialog Preset</text>
             </g>
-            <g id="ReusableComposeNode">
+            <g id="Spacer">
             </g>
-            <g id="ReusableComposeNode">
+            <g id="BasicText">
               <text font-size="31.5" font-family="Roboto" font-weight="400" letter-spacing="1.05" fill="#494949"><tspan x="84" y="908" textLength="905" lengthAdjust="spacing">Tap the trigger button in the preview above to open the modal</tspan><tspan x="84" y="950" textLength="90" lengthAdjust="spacing">dialog</tspan></text>
             </g>
-            <g id="ReusableComposeNode">
+            <g id="Spacer">
             </g>
-            <g id="ReusableComposeNode">
-              <g id="ReusableComposeNode">
+            <g id="FlowRow">
+              <g id="Box">
                 <rect x="84" y="1014" width="282" height="84" rx="42" ry="42" fill="#E4F8F5"/>
-                <g id="ReusableComposeNode">
-                  <g id="ReusableComposeNode">
+                <g id="Row">
+                  <g id="Spacer">
                   </g>
-                  <g id="ReusableComposeNode">
+                  <g id="BasicText">
                     <text x="126" y="1066.86" font-size="31.5" font-family="Roboto" font-weight="600" letter-spacing="1.31" fill="#005E53">Confirmation</text>
                   </g>
-                  <g id="ReusableComposeNode">
+                  <g id="Spacer">
                   </g>
                 </g>
               </g>
-              <g id="ReusableComposeNode">
+              <g id="Box">
                 <rect x="388" y="1015" width="246" height="82" rx="41" ry="41" fill="none" stroke="#C5C6CA" stroke-width="2.62"/>
-                <g id="ReusableComposeNode">
-                  <g id="ReusableComposeNode">
+                <g id="Row">
+                  <g id="Spacer">
                   </g>
-                  <g id="ReusableComposeNode">
+                  <g id="BasicText">
                     <text x="429" y="1066.86" font-size="31.5" font-family="Roboto" font-weight="400" letter-spacing="1.31" fill="#494949">Info Dialog</text>
                   </g>
-                  <g id="ReusableComposeNode">
+                  <g id="Spacer">
                   </g>
                 </g>
               </g>
-              <g id="ReusableComposeNode">
+              <g id="Box">
                 <rect x="657" y="1015" width="311" height="82" rx="41" ry="41" fill="none" stroke="#C5C6CA" stroke-width="2.62"/>
-                <g id="ReusableComposeNode">
-                  <g id="ReusableComposeNode">
+                <g id="Row">
+                  <g id="Spacer">
                   </g>
-                  <g id="ReusableComposeNode">
+                  <g id="BasicText">
                     <text x="698" y="1066.86" font-size="31.5" font-family="Roboto" font-weight="400" letter-spacing="1.31" fill="#494949">Feedback Form</text>
                   </g>
-                  <g id="ReusableComposeNode">
+                  <g id="Spacer">
                   </g>
                 </g>
               </g>
