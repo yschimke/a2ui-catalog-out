@@ -1,6 +1,6 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-07T02:55:43.655Z",
+  "generatedAt": "2026-12-08T20:01:32.872Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/a2ui-catalog",
@@ -10,34 +10,6 @@
         "sha": "b148d86a6d60ef3f12e9f1cea5d472b31bdac0c3",
         "subject": "chore(deps): update dependency com.ncorti.ktfmt.gradle to v0.28.0 (#50)",
         "at": "2026-11-20T07:20:21Z",
-        "author": "renovate[bot]",
-        "previewIds": [
-          "button__ideal__default",
-          "card__ideal__default",
-          "tabs__ideal__default",
-          "divider__ideal__default",
-          "checkbox__ideal__default",
-          "choicepicker__ideal__default",
-          "datetimeinput__ideal__default",
-          "slider__ideal__default",
-          "textfield__ideal__default"
-        ],
-        "components": [
-          "Button",
-          "Card",
-          "Tabs",
-          "Divider",
-          "CheckBox",
-          "ChoicePicker",
-          "DateTimeInput",
-          "Slider",
-          "TextField"
-        ]
-      },
-      {
-        "sha": "0f9478fc07187298c7ce003d96f9116021717cc9",
-        "subject": "chore(deps): update compose-ai-tools to v2.88.0 (#49)",
-        "at": "2026-11-07T16:25:35Z",
         "author": "renovate[bot]",
         "previewIds": [
           "button__ideal__default",

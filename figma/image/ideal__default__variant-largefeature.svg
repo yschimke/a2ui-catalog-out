@@ -8,9 +8,9 @@
 </defs>
 <g transform="translate(0, 0)">
   <g id="Root">
-    <g id="ReusableComposeNode">
+    <g id="Box">
       <rect x="0" y="0" width="756" height="756" fill="#FEF7FF"/>
-      <g id="ReusableComposeNode">
+      <g id="Image">
         <rect x="42" y="42" width="672" height="672" rx="42" ry="42" fill="url(#gf-0)"/>
       </g>
     </g>
