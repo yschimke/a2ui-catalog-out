@@ -1,6 +1,6 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-10T23:16:13.241Z",
+  "generatedAt": "2026-12-14T06:17:34.457Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/a2ui-catalog",
