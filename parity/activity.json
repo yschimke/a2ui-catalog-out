@@ -1,6 +1,6 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-14T06:17:34.457Z",
+  "generatedAt": "2026-12-18T19:13:31.665Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/a2ui-catalog",
@@ -35,5 +35,17 @@
         ]
       }
     ]
+  },
+  "figma": {
+    "fileKey": "ocdacdEsnHipMJD3egzxKb",
+    "fileName": "Material 3 Design Kit (Community)",
+    "versions": [
+      {
+        "id": "2433703665953664132",
+        "at": "2026-12-16T20:26:15Z",
+        "author": "Figma"
+      }
+    ],
+    "comments": []
   }
 }
