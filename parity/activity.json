@@ -1,11 +1,35 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-14T06:09:57.564Z",
+  "generatedAt": "2026-12-18T19:05:48.335Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/a2ui-catalog",
     "ref": "main",
     "events": [
+      {
+        "sha": "847d0b07147c23d3896e213b0d31d8900f4e808f",
+        "subject": "fix(deps): update dependency ee.schimke.composeai:compose-preview-daemon-bom to v3.30.6 (#112)",
+        "at": "2026-12-18T18:59:56Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "3c59edb850f1bd5bfe9d6b158150ee3d22caef18",
+        "subject": "chore(deps): update dependency node to v26.15.1 (#111)",
+        "at": "2026-12-18T18:59:49Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "2917957d6533055c8317fc26c8dc17dbae078fc1",
+        "subject": "chore(deps): update github-actions (#110)",
+        "at": "2026-12-16T20:00:22Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "8601626df7ea36ae627e5526d3b8291c9126f6f7",
         "subject": "chore(deps): update gradle to v9.9.4 (#108)",
@@ -298,86 +322,6 @@
         "sha": "93f2ec63b1d2d903850079438c2cc99dcbc635b2",
         "subject": "chore(deps): update compose-ai-tools to v2.101.0 (#73)",
         "at": "2026-11-19T06:14:54Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "2f9b509f173191b3d21203499bc083248db35c2d",
-        "subject": "fix(deps): update compose-multiplatform to v1.13.0-rc01 (#71)",
-        "at": "2026-11-18T17:55:44Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "0a13b70dcf86373d5f0856b8f27363cb253bf8b2",
-        "subject": "chore(deps): update compose-ai-tools (#72)",
-        "at": "2026-11-18T17:54:41Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "563e6affb29b133930b54c66e5a5e6d405eafd8b",
-        "subject": "chore(deps): update compose-ai-tools to v2.98.0 (#70)",
-        "at": "2026-11-18T02:49:39Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "9a3aabd33a56e04d9f675419baed53b290de2aa7",
-        "subject": "chore(deps): update compose-ai-tools (#69)",
-        "at": "2026-11-17T01:56:37Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "e6c46654f143fc93a9146fef0d66a7fbbb21536b",
-        "subject": "chore(deps): update compose-ai-tools (#68)",
-        "at": "2026-11-16T15:46:50Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "291c75df09c31cb2275521918fa051a2d77fc32c",
-        "subject": "chore(deps): update yschimke/compose-ai-tools action to v2.94.1 (#67)",
-        "at": "2026-11-16T07:15:30Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "046f86abf9b6f6605c337fcb455995df4c64b5dc",
-        "subject": "chore(deps): update compose-ai-tools to v2.94.0 (#65)",
-        "at": "2026-11-15T13:42:40Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "d7fc2c6d20fe809f8529b004a9d53566644f452b",
-        "subject": "fix(deps): update dependency ee.schimke.composeai:compose-preview-daemon-bom to v3.28.0 (#66)",
-        "at": "2026-11-15T13:39:42Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "c9b8cd3f2a572011671b21a45234fbc792f6845e",
-        "subject": "chore(deps): update compose-ai-tools to v2.92.0 (#64)",
-        "at": "2026-11-14T11:39:47Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "0530708683c46e249534dfd336a923a89c7e7fe7",
-        "subject": "chore(deps): update actions/setup-java action to v6.3.0 (#63)",
-        "at": "2026-11-14T07:00:17Z",
         "author": "renovate[bot]",
         "previewIds": [],
         "components": []
