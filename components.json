@@ -17,7 +17,8 @@
                 "descriptor": "(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/kotlin/ee/schimke/a2uicatalog/sections/Actions.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -114,7 +115,8 @@
                 "descriptor": "(Ljava/lang/Object;Landroidx/compose/runtime/Composer;I)V",
                 "sourceFile": "src/main/kotlin/ee/schimke/a2uicatalog/sections/Content.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -180,7 +182,8 @@
                 "descriptor": "(Ljava/lang/String;Ljava/lang/String;Landroidx/compose/runtime/Composer;I)V",
                 "sourceFile": "src/main/kotlin/ee/schimke/a2uicatalog/sections/Content.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -279,7 +282,8 @@
                 "descriptor": "(ZLandroidx/compose/runtime/Composer;I)V",
                 "sourceFile": "src/main/kotlin/ee/schimke/a2uicatalog/sections/Fields.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -340,7 +344,8 @@
                 "descriptor": "(Ljava/lang/String;Ljava/lang/String;Ljava/util/List;Ljava/lang/String;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/kotlin/ee/schimke/a2uicatalog/sections/Fields.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -445,7 +450,8 @@
                 "descriptor": "(ZZLjava/lang/String;Landroidx/compose/runtime/Composer;I)V",
                 "sourceFile": "src/main/kotlin/ee/schimke/a2uicatalog/sections/Fields.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -537,7 +543,8 @@
                 "descriptor": "(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/kotlin/ee/schimke/a2uicatalog/sections/Fields.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -639,7 +646,8 @@
                 "descriptor": "(Ljava/lang/String;Landroidx/compose/runtime/Composer;I)V",
                 "sourceFile": "src/main/kotlin/ee/schimke/a2uicatalog/sections/Layout.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -705,7 +713,8 @@
                 "descriptor": "(Ljava/lang/String;Landroidx/compose/runtime/Composer;I)V",
                 "sourceFile": "src/main/kotlin/ee/schimke/a2uicatalog/sections/Layout.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -766,7 +775,8 @@
                 "descriptor": "(Ljava/lang/String;Landroidx/compose/runtime/Composer;I)V",
                 "sourceFile": "src/main/kotlin/ee/schimke/a2uicatalog/sections/Layout.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -837,7 +847,8 @@
                 "descriptor": "(Ljava/lang/String;Ljava/lang/String;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/kotlin/ee/schimke/a2uicatalog/sections/Media.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
