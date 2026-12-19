@@ -1,11 +1,27 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-18T19:11:41.569Z",
+  "generatedAt": "2026-12-19T17:48:45.228Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/a2ui-catalog",
     "ref": "main",
     "events": [
+      {
+        "sha": "9dda0c8a17e46c0f697d9e967a4752f17f92aca9",
+        "subject": "chore(deps): update compose-ai-tools to v2.113.4 (#114)",
+        "at": "2026-12-19T17:37:41Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "a922156ac12e92fab3e9a03214879c7f7ce912e6",
+        "subject": "chore(deps): update yschimke/compose-ai-tools action to v2.113.3 (#113)",
+        "at": "2026-12-19T13:52:54Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "df378672786bf462e21967b5dfe3448eacab9700",
         "subject": "chore(deps): update compose-ai-tools to v2.112.0 (#109)",
@@ -323,14 +339,6 @@
         "subject": "chore(samples): update vendored A2UI demo samples to 1.0.0-alpha02 (#74)",
         "at": "2026-11-19T22:47:44Z",
         "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "93f2ec63b1d2d903850079438c2cc99dcbc635b2",
-        "subject": "chore(deps): update compose-ai-tools to v2.101.0 (#73)",
-        "at": "2026-11-19T06:14:54Z",
-        "author": "renovate[bot]",
         "previewIds": [],
         "components": []
       }
