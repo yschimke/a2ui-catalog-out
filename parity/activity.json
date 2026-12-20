@@ -1,11 +1,19 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-20T05:24:12.324Z",
+  "generatedAt": "2026-12-20T09:00:46.577Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/a2ui-catalog",
     "ref": "main",
     "events": [
+      {
+        "sha": "118c1046e40a226b17a9bf92a86f89d6478057c9",
+        "subject": "chore(samples): update vendored A2UI demo samples to 1.0.0-alpha03 (#116)",
+        "at": "2026-12-20T08:44:47Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "a746d95c2802b420ab1ac2ca46dd82ac4a1ee1e6",
         "subject": "fix(deps): update dependency ee.schimke.composeai:compose-preview-daemon-bom to v3.30.8 (#115)",
@@ -290,46 +298,6 @@
         "sha": "353b30fc0e885c4c28d1070045b21415c47ea76b",
         "subject": "chore(deps): update dependency java-jdk to v21.0.13+100000002.0.lts (#79)",
         "at": "2026-11-20T12:04:18Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "407b73735c910785eac5b26ad7af1e2026980588",
-        "subject": "chore(deps): update yschimke/compose-ai-tools action to v2.102.0 (#78)",
-        "at": "2026-11-20T07:32:25Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "332d999093e045e395af6b8251d670e8da315df9",
-        "subject": "chore(deps): update dependency node to v26.13.1 (#76)",
-        "at": "2026-11-20T07:32:06Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "3a977ba9a22678f0a9068c3464d16651cce51af3",
-        "subject": "fix(deps): update dependency ee.schimke.composeai:compose-preview-daemon-bom to v3.28.1 (#77)",
-        "at": "2026-11-20T07:23:56Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "b148d86a6d60ef3f12e9f1cea5d472b31bdac0c3",
-        "subject": "chore(deps): update dependency com.ncorti.ktfmt.gradle to v0.28.0 (#50)",
-        "at": "2026-11-20T07:20:21Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "6f81c64e315192aa3c99036c2fbf2c7c26b523ea",
-        "subject": "chore(deps): update dependency node to v26 (#42)",
-        "at": "2026-11-20T07:06:02Z",
         "author": "renovate[bot]",
         "previewIds": [],
         "components": []
