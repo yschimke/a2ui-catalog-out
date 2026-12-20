@@ -460,7 +460,7 @@
     "functionName": "ComponentListPreview",
     "module": "samples-catalog",
     "renderBasename": "ComponentListPreview_Component_list-6973286a.png",
-    "sha256": "418b4464f06ed37515cf69289bed0eb79f17240edbe486996b7ea3ac003cbd18",
+    "sha256": "f3c1971c1ef253b733b659cd57d48a562faf2e5bc303317a6d99ed820c03c7aa",
     "sourceFile": "src/main/kotlin/ee/schimke/a2uicatalog/samples/SamplePreviews.kt"
   },
   "samples-catalog/ee.schimke.a2uicatalog.samples.SamplePreviewsKt.DateTimeInputSamplePreview_DateTimeInput": {
