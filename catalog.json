@@ -7413,7 +7413,7 @@
     "androidx.compose.material3:material3-a2ui"
   ],
   "renderer": "compose-preview 2.113.4",
-  "generatedAt": "2026-12-19T17:48:30.679Z",
+  "generatedAt": "2026-12-20T05:23:57.433Z",
   "display": {
     "role": "samples",
     "hero": "Button"

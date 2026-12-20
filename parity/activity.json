@@ -1,11 +1,19 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-19T17:48:45.228Z",
+  "generatedAt": "2026-12-20T05:24:12.324Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/a2ui-catalog",
     "ref": "main",
     "events": [
+      {
+        "sha": "a746d95c2802b420ab1ac2ca46dd82ac4a1ee1e6",
+        "subject": "fix(deps): update dependency ee.schimke.composeai:compose-preview-daemon-bom to v3.30.8 (#115)",
+        "at": "2026-12-20T05:18:38Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "9dda0c8a17e46c0f697d9e967a4752f17f92aca9",
         "subject": "chore(deps): update compose-ai-tools to v2.113.4 (#114)",
@@ -323,22 +331,6 @@
         "subject": "chore(deps): update dependency node to v26 (#42)",
         "at": "2026-11-20T07:06:02Z",
         "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "fe009cc1fbb6128c8c90d6ee508ebdc125bc699a",
-        "subject": "chore(deps): update gradle to v9.9.2 (#75)",
-        "at": "2026-11-19T22:58:23Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "621129cfc0084a5241dfa85c0ba8e6306bd4c26e",
-        "subject": "chore(samples): update vendored A2UI demo samples to 1.0.0-alpha02 (#74)",
-        "at": "2026-11-19T22:47:44Z",
-        "author": "Yuri Schimke",
         "previewIds": [],
         "components": []
       }
