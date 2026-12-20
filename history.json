@@ -1,6 +1,6 @@
 {
     "formatVersion": "compose-preview-history/v1",
-    "generatedFrom": "94bc512cbec42b19f76d9fdbee7a2b9dcf33dd40",
+    "generatedFrom": "907f087be4aec98601d91763f3220e05eef1c896",
     "previews": {
         "catalog/ee.schimke.a2uicatalog.playground.PlaygroundKt.A2uiDocumentPreview_A2UI document": {
             "path": "renders/catalog/A2uiDocumentPreview_A2UI_document-a3b0ade7.png",
@@ -882,6 +882,13 @@
             "path": "renders/samples-catalog/ComponentListPreview_Component_list-6973286a.png",
             "versions": [
                 {
+                    "blob": "9c6c699339022a8a49e0ca9e14d5364384656c6d",
+                    "commit": "907f087be4aec98601d91763f3220e05eef1c896",
+                    "date": "2026-12-20T08:50:12Z",
+                    "sourceSha": "118c1046",
+                    "commits": 1
+                },
+                {
                     "blob": "7c6ab483f052e39d8ef5f4e766f1701ade4fd383",
                     "commit": "02ba34a7ff71c76063d5a85e0dc98cc084dc6d9e",
                     "date": "2026-10-02T09:35:57Z",
@@ -889,7 +896,7 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
