@@ -27,12 +27,6 @@
           "componentId": "Button"
         },
         "uri": "figma:ocdacdEsnHipMJD3egzxKb/57994:2324"
-      },
-      "match": {
-        "percent": 25.68,
-        "changedPercent": 78.49,
-        "scoreVersion": 3,
-        "geometry": 30.4
       }
     },
     {
@@ -61,11 +55,6 @@
           "componentId": "Card"
         },
         "uri": "figma:ocdacdEsnHipMJD3egzxKb/52346:27574"
-      },
-      "match": {
-        "percent": 70.92,
-        "changedPercent": 52.31,
-        "scoreVersion": 3
       }
     },
     {
@@ -94,12 +83,6 @@
           "componentId": "Tabs"
         },
         "uri": "figma:ocdacdEsnHipMJD3egzxKb/54563:40116"
-      },
-      "match": {
-        "percent": 85.28,
-        "changedPercent": 19.74,
-        "scoreVersion": 3,
-        "geometry": 52.9
       }
     },
     {
@@ -128,12 +111,6 @@
           "componentId": "Divider"
         },
         "uri": "figma:ocdacdEsnHipMJD3egzxKb/51816:5860"
-      },
-      "match": {
-        "percent": 90.47,
-        "changedPercent": 99.36,
-        "scoreVersion": 3,
-        "geometry": 93.9
       }
     },
     {
@@ -162,12 +139,6 @@
           "componentId": "CheckBox"
         },
         "uri": "figma:ocdacdEsnHipMJD3egzxKb/51859:5629"
-      },
-      "match": {
-        "percent": 63.97,
-        "changedPercent": 100,
-        "scoreVersion": 3,
-        "geometry": 73
       }
     },
     {
@@ -196,12 +167,6 @@
           "componentId": "ChoicePicker"
         },
         "uri": "figma:ocdacdEsnHipMJD3egzxKb/53923:28465"
-      },
-      "match": {
-        "percent": 87.73,
-        "changedPercent": 83.39,
-        "scoreVersion": 3,
-        "geometry": 23.3
       }
     },
     {
@@ -230,12 +195,6 @@
           "componentId": "DateTimeInput"
         },
         "uri": "figma:ocdacdEsnHipMJD3egzxKb/53923:28267"
-      },
-      "match": {
-        "percent": 83.82,
-        "changedPercent": 100,
-        "scoreVersion": 3,
-        "geometry": 49.2
       }
     },
     {
@@ -264,12 +223,6 @@
           "componentId": "Slider"
         },
         "uri": "figma:ocdacdEsnHipMJD3egzxKb/58008:10357"
-      },
-      "match": {
-        "percent": 69.07,
-        "changedPercent": 89.96,
-        "scoreVersion": 3,
-        "geometry": 53.4
       }
     },
     {
@@ -298,12 +251,6 @@
           "componentId": "TextField"
         },
         "uri": "figma:ocdacdEsnHipMJD3egzxKb/52798:24397"
-      },
-      "match": {
-        "percent": 86.11,
-        "changedPercent": 97.5,
-        "scoreVersion": 3,
-        "geometry": 23.8
       }
     }
   ]
