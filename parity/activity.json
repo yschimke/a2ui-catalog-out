@@ -1,11 +1,19 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-21T06:09:07.297Z",
+  "generatedAt": "2026-12-28T06:10:22.849Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/a2ui-catalog",
     "ref": "main",
     "events": [
+      {
+        "sha": "50d43d50af76235a9b10c5641c7e60e4b84d5baa",
+        "subject": "ci: download Maven Central artifacts through the shared mirror (#117)",
+        "at": "2026-12-26T13:24:16Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "118c1046e40a226b17a9bf92a86f89d6478057c9",
         "subject": "chore(samples): update vendored A2UI demo samples to 1.0.0-alpha03 (#116)",
@@ -202,78 +210,6 @@
         "sha": "f33fb324eda8c581a8433842a3c12a726fe70654",
         "subject": "chore(deps): update compose-ai-tools to v2.105.0 (#91)",
         "at": "2026-11-30T06:34:27Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "a7e875ff36308849c6608ae10228e275436dbc11",
-        "subject": "chore(deps): update gradle to v9.9.3 (#90)",
-        "at": "2026-11-27T17:04:29Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "f80c7546651938f94fdb252211a24528c2cc618c",
-        "subject": "chore(deps): update dependency com.android.library to v9.5.3 (#89)",
-        "at": "2026-11-27T01:46:28Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "8f10fb96031b749a60d7e494ffc7b55f9d68e626",
-        "subject": "fix(deps): update dependency org.robolectric:robolectric to v4.18.1 (#88)",
-        "at": "2026-11-25T06:49:36Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "96700302bddc28648e98cf020fe8a571d48837a4",
-        "subject": "chore(deps): update compose-ai-tools to v2.104.0 (#87)",
-        "at": "2026-11-25T00:01:46Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "a97a624d87e01c4e80505ab1460dab127819db84",
-        "subject": "fix(deps): update dependency ee.schimke.composeai:compose-preview-daemon-bom to v3.29.1 (#86)",
-        "at": "2026-11-24T23:59:41Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "16f2db11256fb96c1e4dde1f8aedfc821db9841a",
-        "subject": "chore(deps): update amannn/action-semantic-pull-request action to v6.1.4 (#85)",
-        "at": "2026-11-24T23:59:37Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "a51d6c46a9b355ff9babee1bd870671e1ee0c6a0",
-        "subject": "fix(deps): update dependency ee.schimke.composeai:compose-preview-daemon-bom to v3.29.0 (#84)",
-        "at": "2026-11-22T22:14:29Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "260380457f4c0bab7c7c4a2b69488b7e5949353b",
-        "subject": "chore(deps): update compose-ai-tools to v2.103.0 (#83)",
-        "at": "2026-11-22T01:19:41Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "85a2719695e79f6dcd3143d377f700a6bb806505",
-        "subject": "fix(deps): update dependency ee.schimke.composeai:compose-preview-daemon-bom to v3.28.2 (#82)",
-        "at": "2026-11-21T14:28:40Z",
         "author": "renovate[bot]",
         "previewIds": [],
         "components": []
